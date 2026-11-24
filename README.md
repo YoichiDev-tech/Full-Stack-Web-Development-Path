@@ -60,7 +60,8 @@ knowledge base and technical roadmap.
 
 ## Bootstrap
 - Introduction + setup
-
+- Bootstrap Layout
+- Bootstrap Components
 
 ## Practical Projects
 
@@ -80,8 +81,8 @@ The goal is to design three pricing card tables, without modifying
 the HTML document and working on in it with the internal style element.
 
 Display Grid: Chess Board -
-The goal is to use the tools learnt to build a chess board; grid
-+ grid templates.
+The goal is to use the tools learnt to build a chess board; 
+grid + grid templates.
 
 Mondrian Art Final Project - 
 The goal is to build an artistic painting using CSS tools from the 
