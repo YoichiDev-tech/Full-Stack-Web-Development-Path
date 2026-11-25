@@ -88,6 +88,11 @@ Mondrian Art Final Project -
 The goal is to build an artistic painting using CSS tools from the 
 Mondrian artist real world paintings made in CSS Grid.
 
+### Bootstrap
+TinDog Final Project - 
+The goal is to build a startup website that reminds of Tinder
+but for dogs using Bootstrap to style layout and components.
+
 ## Challenges & Solutions
 
 ### CSS
@@ -110,3 +115,12 @@ One of the challenge was to think of this painting as a
 house planimetry and work on it as an architect and using 
 imagination for the rooms (grids/grid template columns - grid template rows), 
 spacing and also using the flex-box.
+
+
+TinDog Final Project - 
+One of the struggle was to get used to the fact of
+checking the documentation and copy&paste from
+the inspect element; (not a struggle) another was
+to get used to the fact there weren't huge changes to
+apply to the codebase as Bootstrap did most of the job
+and I had to just retouch just to add some personal touch.
