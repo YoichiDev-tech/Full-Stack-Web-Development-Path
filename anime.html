@@ -3,82 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Anime Ranking</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
     <link rel="stylesheet" href="anime.css">
 </head>
+
 <body>
-    <main>
-         <h1>Welcome to my Anime Ranking List's page</h1>
-        <p>
-            Disclaimer: this page is completely based on personal taste and <br> 
-            does not follow the real world listing reasoning.
-        </p>    
 
-        <div class="anime-container">
+    <main class="container py-5">
 
-            <div class="anime-listing">
-                <h2 class="green-text">Watched anime until completion:</h2>
-                <ul>
-                    <li>Dragon Ball</li>
-                    <li>Death Note</li>
-                    <li>My Hero Academia</li>
-                    <li>Apothecary</li>
-                    <li>The Seven Deadly Sins</li>
-                    <li>Digimon</li>
-                    <li>Pokemon</li>
-                    <li>Full-Metal Alchemist</li>
-                    <li>Inazuma Eleven</li>
-                    <li>Ultimate Muscle</li>
-                    <li>Holly & Benji</li>
-                    <li>Hamtaro</li>
-                    <li>Keroro</li>
-                    <li>Yu Gi Oh</li>
-                    <li>Medabots</li>
-                    <li>Hunter Hunter</li>
-                    <li>Tiger Man</li>
-                    <li>Mega Man</li>
-                    <li>Bey Blades</li>
-                    <li>Bakugan</li>
-                    <li>Zoids</li>
-                    <li>Cavalieri dello Zodiaco</li>
-                    <li>Lady Oscar</li>
-                    <li>Gundam</li>
-                    <li>Mermaid Melody</li>
-                    <li>B-Daman</li>
-                    <li>Lupin</li>
-                    <li>Mila & Shiro</li>
-                </ul>
+        <header class="text-center mb-5">
+            <h1 class="display-4 fw-bold">
+                Welcome to My Anime Ranking
+            </h1>
+
+            <p class="lead">
+                Disclaimer: This page is completely based on personal taste
+                and does not follow real-world ranking criteria.
+            </p>
+        </header>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <section class="card anime-listing h-100">
+                    <div class="card-body">
+                        <h2 class="card-title green-text mb-4">
+                            Watched Anime Until Completion
+                        </h2>
+
+                        <ul class="mb-0">
+                            <li>Dragon Ball</li>
+                            <li>Death Note</li>
+                            <li>My Hero Academia</li>
+                            <li>Apothecary</li>
+                            <li>The Seven Deadly Sins</li>
+                            <li>Digimon</li>
+                            <li>Pokemon</li>
+                            <li>Full-Metal Alchemist</li>
+                            <li>Inazuma Eleven</li>
+                            <li>Ultimate Muscle</li>
+                            <li>Holly & Benji</li>
+                            <li>Hamtaro</li>
+                            <li>Keroro</li>
+                            <li>Yu Gi Oh</li>
+                            <li>Medabots</li>
+                            <li>Hunter Hunter</li>
+                            <li>Tiger Man</li>
+                            <li>Mega Man</li>
+                            <li>Bey Blades</li>
+                            <li>Bakugan</li>
+                            <li>Zoids</li>
+                            <li>Cavalieri dello Zodiaco</li>
+                            <li>Lady Oscar</li>
+                            <li>Gundam</li>
+                            <li>Mermaid Melody</li>
+                            <li>B-Daman</li>
+                            <li>Lupin</li>
+                            <li>Mila & Shiro</li>
+                        </ul>
+                    </div>
+                </section>
             </div>
 
-            <div class="anime-listing">
-                <h2 class="blue-text">Watched anime that are still ongoing in reality</h2>
-                <ol>
-                    <li>One Piece</li>
-                    <li>Solo Leveling</li>
-                    <li>Blue Lock</li>
-                    <li>Jujutsu no Kaisen</li>
-                    <li>Detective Conan: Case Closed</li>
-                </ol>
+            <div class="col-12 col-md-6 col-lg-4">
+                <section class="card anime-listing h-100">
+                    <div class="card-body">
+                        <h2 class="card-title blue-text mb-4">
+                            Anime Still Ongoing
+                        </h2>
+
+                        <ol class="mb-0">
+                            <li>One Piece</li>
+                            <li>Solo Leveling</li>
+                            <li>Blue Lock</li>
+                            <li>Jujutsu no Kaisen</li>
+                        </ol>
+                    </div>
+                </section>
             </div>
 
-            <div class="anime-listing">
-                <h2 class="red-text">Watched anime but not finished yet</h2>
-                <ol>
-                    <li>Naruto</li>
-                    <li>Demon Slayer</li>
-                    <li>Doctor Stone</li>
-                    <li>Guilty Crown</li>
-                    <li>B III: The Beginning</li>
-                    <li>Yasuke</li>
-                    <li>The Shield Hero</li>
-                </ol>
+            <div class="col-12 col-md-6 col-lg-4">
+                <section class="card anime-listing h-100">
+                    <div class="card-body">
+                        <h2 class="card-title red-text mb-4">
+                            Watched Anime Not Finished Yet
+                        </h2>
+
+                        <ol class="mb-0">
+                            <li>Naruto</li>
+                            <li>Demon Slayer</li>
+                            <li>Doctor Stone</li>
+                            <li>Detective Conan: Case Closed</li>
+                            <li>Guilty Crown</li>
+                            <li>B III: The Beginning</li>
+                            <li>Yasuke</li>
+                            <li>The Shield Hero</li>
+                        </ol>
+                    </div>
+                </section>
             </div>
 
         </div>
-        
+
     </main>
 
-   <footer> Copyright discloused. Anime Lover</footer>
-   
+    <footer class="text-center py-4">
+        <p>Copyright disclosed. Anime Lover.</p>
+    </footer>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
 </body>
 </html>

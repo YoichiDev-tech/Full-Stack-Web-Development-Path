@@ -19,6 +19,7 @@ knowledge base and technical roadmap.
 - HTML5
 - CSS3
 - Bootstrap
+- Web Design School
 
 ## Upcoming
 - JavaScript
@@ -63,6 +64,13 @@ knowledge base and technical roadmap.
 - Bootstrap Layout
 - Bootstrap Components
 
+## Web Design School
+- Introduction to Web Design
+- Understanding Colour Theory
+- Understanding Typography and how to choose a Font
+- Manage Attention with UI Design
+- UX Design
+
 ## Practical Projects
 
 ### CSS 
@@ -93,6 +101,10 @@ TinDog Final Project -
 The goal is to build a startup website that reminds of Tinder
 but for dogs using Bootstrap to style layout and components.
 
+### Web Design School
+Hotel Webpage Project - 
+Created a 3 page hotel website using Canva.
+
 ## Challenges & Solutions
 
 ### CSS
@@ -117,6 +129,7 @@ imagination for the rooms (grids/grid template columns - grid template rows),
 spacing and also using the flex-box.
 
 
+### Bootstrap
 TinDog Final Project - 
 One of the struggle was to get used to the fact of
 checking the documentation and copy&paste from
