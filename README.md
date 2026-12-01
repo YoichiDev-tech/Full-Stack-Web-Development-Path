@@ -1,139 +1,333 @@
-# Full-Stack Development
+# Full-Stack Development Path
 
-My journey towards becoming a Full-Stack Developer.
+A practical learning journal documenting my development towards becoming a Full-Stack Developer.
 
-## Introduction
-Documenting my progress as I learn the technologies, concepts 
-and tools required to design, develop and deploy real-world apps.
+This repository records my technical progress, practical experience, 
+problem-solving process and understanding of modern web development.
 
-## My Goals
-My goal is to become capable independently building production-ready
-apps, SaaS products and scalable web platforms.
+Rather than serving as a simple list of completed lessons, 
+it aims to document how concepts are understood, applied, tested and improved through practical work.
 
-The current repo, will be my technical learning journal, 
-knowledge base and technical roadmap.
+## About This Repository
 
-# Stack
+My objective is to develop the ability to independently design, build, maintain and deploy full-stack applications.
 
-## Current Focus 
-- HTML5
-- CSS3
-- Bootstrap
-- Web Design School
+This involves more than learning programming languages and frameworks. 
+It requires understanding how different parts of an application work together, 
+making technical decisions, debugging problems, writing maintainable code and collaborating with other developers.
 
-## Upcoming
-- JavaScript
-- JQuery
-- Node.js
-- Express.js
-- Git & GitHub
-- SQL
-- PostgreSQL
-- React.js
+This repository serves three purposes:
 
-## Future Expansion
-- Web3
-- Smart Contracts
-- DApp
+1. **Learning journal:** Documenting concepts, technical discoveries, challenges and lessons learned.
+2. **Technical knowledge base:** Keeping useful explanations, examples, references and implementation notes.
+3. **Development record:** Showing how my skills evolve through practical projects and real development experience.
 
-# What I've learnt
+The repository is continuously updated as my knowledge and experience grow.
 
-## HTML5
-- Semantic HTML
-- HTML document structure
-- Forms and input elements
-- Accessibility fundamentals
+## Learning Approach
 
-## CSS3
-- CSS syntax and selectors
-- Cascade and specificity
-- Box model
-- CSS positioning
-- Display Property
-- Float and Clear
-- CSS Media Query
-- Display: Flex
-- Flex Layout
-- Flex Sizing
-- Display: Grid
-- Grid Sizing
-- Grid Placement
+My learning process is based on applying concepts rather than simply completing lessons.
 
-## Bootstrap
-- Introduction + setup
-- Bootstrap Layout
-- Bootstrap Components
+For each important topic, I aim to:
 
-## Web Design School
-- Introduction to Web Design
-- Understanding Colour Theory
-- Understanding Typography and how to choose a Font
-- Manage Attention with UI Design
-- UX Design
+- Understand the underlying concept and why it is used.
+- Practise implementing it independently.
+- Apply it to a practical exercise or project.
+- Identify problems and investigate possible solutions.
+- Understand the trade-offs behind different approaches.
+- Document what I learned and what I would improve next time.
 
-## Practical Projects
+AI-assisted development tools may be used for research, debugging and implementation support, 
+but understanding, reviewing and validating the resulting code remain essential parts of my learning process.
 
-### CSS 
-Flag Project - 
-The goal, is to build a flag without changing the existing HTML document
-and only working in the style.css file. This meant, putting together
-all the pieces learnt so far and combining selectors to design it.
+## Technology Roadmap
 
-Web Design Agency -  
-The goal, is to build a web design agency's page without changing the
-existing HTML document and only working on the style.css file by applying
-all the topics covered so far (last topic, Media Query).
+The roadmap distinguishes between technologies I have already used, 
+my current structured learning focus and areas I intend to develop further.
 
-Flexbox Pricing Table - 
-The goal is to design three pricing card tables, without modifying
-the HTML document and working on in it with the internal style element.
+### 1. Previously Used — Practical Exposure
 
-Display Grid: Chess Board -
-The goal is to use the tools learnt to build a chess board; 
-grid + grid templates.
+These technologies have been used in previous development work. 
+They remain part of my technical foundation and will be revisited as I deepen my understanding.
 
-Mondrian Art Final Project - 
-The goal is to build an artistic painting using CSS tools from the 
-Mondrian artist real world paintings made in CSS Grid.
+| Technology | Experience |
+|---|---|
+| React | Previously used for frontend application development |
+| TypeScript | Previously used for typed application development |
+| Node.js | Previously used in JavaScript development environments and projects |
+| Express.js | Previously used for backend/API development |
+
+Previous use does not imply mastery. The objective is to strengthen these skills through more deliberate implementation, 
+deeper understanding and larger projects.
+
+### 2. Current Learning Focus — Web Development Foundations
+
+**HTML5**
+- Semantic HTML and document structure.
+- Forms and input elements.
+- Accessibility fundamentals.
+- Structuring content for maintainability.
+
+**CSS3**
+- Selectors, specificity and the cascade.
+- Box model and positioning.
+- Display properties.
+- Flexbox and responsive layouts.
+- CSS Grid.
+- Media queries.
+- Sizing, spacing and visual consistency.
+
+**Bootstrap**
+- Responsive grid system.
+- Layout utilities.
+- Components and customisation.
+- Responsive interface development.
+
+**JavaScript**
+- Variables, data types and operators.
+- Conditional statements and loops.
+- Functions and scope.
+- Arrays and objects.
+- DOM manipulation and events.
+- Modern JavaScript syntax.
+- Asynchronous JavaScript.
+- Promises, async/await and Fetch API.
+
+The immediate objective is to establish strong JavaScript fundamentals 
+before progressing into more complex frontend and backend implementations.
+
+### 3. Next Development Areas — Full-Stack Engineering
+
+**Frontend Development**
+- React fundamentals and component architecture.
+- State management and hooks.
+- React Router and application navigation.
+- Reusable components.
+- API integration.
+- TypeScript in larger React applications.
+- Form handling and validation.
+- Frontend testing.
+
+**Backend Development**
+- Node.js runtime and architecture.
+- Express.js application structure.
+- REST API design.
+- HTTP methods and status codes.
+- Middleware and request handling.
+- Input validation and error handling.
+- Authentication and authorisation.
+- API security and testing.
+
+**Databases**
+- SQL fundamentals.
+- Relational database design.
+- PostgreSQL.
+- Tables, relationships and constraints.
+- Joins, indexes and queries.
+- Database migrations.
+- Data integrity and access control.
+
+**Development Workflow**
+- Git and GitHub.
+- Branching strategies.
+- Issues and pull requests.
+- Code reviews.
+- Debugging and testing.
+- Environment configuration.
+- Documentation.
+- Continuous integration and deployment.
+
+**Deployment and Infrastructure**
+- Linux fundamentals.
+- Command-line workflows.
+- Environment variables and configuration.
+- Docker and containerisation.
+- Application deployment.
+- Production debugging and monitoring.
+
+## Practical Work
+
+Practical exercises and projects are used to reinforce concepts and demonstrate how they apply to real development.
+
+### HTML, CSS and Responsive Design
+
+**Flag Project**
+
+Objective:
+Recreate a flag using CSS while keeping the supplied HTML structure unchanged.
+
+Concepts applied:
+- CSS selectors.
+- Positioning.
+- Dimensions and spacing.
+- Combining multiple styling rules.
+
+**Web Design Agency**
+
+Objective:
+Build a responsive agency webpage using the supplied HTML and CSS.
+
+Concepts applied:
+- CSS layout.
+- Media queries.
+- Object fitting.
+- Viewport sizing.
+- Responsive design.
+
+**Flexbox Pricing Table**
+
+Objective:
+Create a pricing layout with three cards using Flexbox.
+
+Concepts applied:
+- Flex containers.
+- Alignment and distribution.
+- Flex sizing.
+- Responsive layout behaviour.
+
+**CSS Grid Chessboard**
+
+Objective:
+Build a chessboard using CSS Grid.
+
+Concepts applied:
+- Grid containers.
+- Grid templates.
+- Rows and columns.
+- Grid placement.
+
+**Mondrian Art Final Project**
+
+Objective:
+Recreate an artistic composition using CSS Grid.
+
+Concepts applied:
+- Grid templates.
+- Grid sizing and placement.
+- Layout planning.
+- Combining Grid and Flexbox.
 
 ### Bootstrap
-TinDog Final Project - 
-The goal is to build a startup website that reminds of Tinder
-but for dogs using Bootstrap to style layout and components.
 
-### Web Design School
-Hotel Webpage Project - 
-Created a 3 page hotel website using Canva.
+**TinDog Final Project**
 
-## Challenges & Solutions
+Objective:
+Build a responsive startup-style website for a fictional dog-matching service.
 
-### CSS
-Web Design Agency - 
-Challenges found while designing this project,
-was to decide the min-height to 95 of viewport height, as its something new,
-get used to the "justify" keyword and most importantly,
-to the object-fit property: all together, helped me to achieve 
-the result wanted and expected.
+Concepts applied:
+- Bootstrap grid system.
+- Responsive layouts.
+- Bootstrap components.
+- Utility classes.
+- Custom styling alongside a CSS framework.
 
+### Web Design and UX
 
-Flexbox Pricing Table - 
-Challenges found was to use the flexbox properties learnt
-to align the the cards, the text and the button but mainly, 
-to fully understand its work and use-case.
+**Hotel Website Project**
 
+Objective:
+Create a three-page hotel website concept using Canva.
 
-Mondrian Art Final Project - 
-One of the challenge was to think of this painting as a 
-house planimetry and work on it as an architect and using 
-imagination for the rooms (grids/grid template columns - grid template rows), 
-spacing and also using the flex-box.
+Concepts explored:
+- Colour theory.
+- Typography.
+- Visual hierarchy.
+- User attention.
+- UX fundamentals.
+- Page consistency.
 
+## Development Projects and Applied Experience
 
-### Bootstrap
-TinDog Final Project - 
-One of the struggle was to get used to the fact of
-checking the documentation and copy&paste from
-the inspect element; (not a struggle) another was
-to get used to the fact there weren't huge changes to
-apply to the codebase as Bootstrap did most of the job
-and I had to just retouch just to add some personal touch.
+In addition to structured course exercises, independent projects provide opportunities 
+to apply technologies in more realistic scenarios.
+
+These projects may involve frontend development, backend integration, 
+data handling, authentication, API design and application architecture.
+
+The intention is to document meaningful technical contributions rather than simply listing repositories.
+
+Each substantial project should include:
+- Project objective and problem being addressed.
+- Technologies and architecture.
+- My responsibilities and contributions.
+- Important implementation decisions.
+- Technical challenges and debugging.
+- Testing and validation.
+- Results and future improvements.
+
+## Problem-Solving and Technical Reflections
+
+Understanding why something works is as important as making it work.
+
+This section records lessons learned from practical development.
+
+### CSS — Web Design Agency
+
+One challenge was determining the appropriate page height using viewport units.
+
+I also needed to become more comfortable with alignment properties and the `object-fit` property.
+
+Working through these issues helped me understand how layout sizing, image behaviour and responsive design interact.
+
+### CSS — Flexbox Pricing Table
+
+The main challenge was understanding how Flexbox distributes available space 
+and how its properties affect the alignment of cards, text and buttons.
+
+The exercise reinforced the importance of understanding layout behaviour rather than relying on trial and error.
+
+### CSS — Mondrian Art
+
+The challenge was translating a visual composition into a structured grid.
+
+Thinking of the composition as a floor plan helped me plan the rows, columns, spacing and placement of individual elements.
+
+This exercise reinforced how CSS Grid can represent complex layouts through a deliberate structure.
+
+### Bootstrap — TinDog
+
+An important learning point was understanding how much of the layout and component behaviour Bootstrap provides.
+
+The exercise also reinforced the importance of consulting framework documentation and understanding existing component styles before making custom changes.
+
+## Technical Documentation
+
+As the repository grows, technical notes will be organised around concepts and practical implementation.
+
+Potential documentation areas include:
+
+- JavaScript fundamentals and advanced concepts.
+- DOM manipulation and browser APIs.
+- React architecture and component patterns.
+- TypeScript fundamentals and application typing.
+- Node.js and Express API development.
+- REST API design and integration.
+- SQL and PostgreSQL.
+- Git workflows and collaboration.
+- Testing and debugging.
+- Linux and development environments.
+
+Documentation should explain concepts, demonstrate practical examples and record important decisions or lessons.
+
+## Development Principles
+
+The following principles guide my approach to software development:
+
+- **Understand before implementing:** Know what a solution does and why it is needed.
+- **Write maintainable code:** Prioritise readability, structure and clear responsibilities.
+- **Learn through practice:** Apply concepts in projects rather than relying exclusively on theory.
+- **Debug systematically:** Investigate root causes instead of repeatedly applying random fixes.
+- **Use documentation:** Understand the tools and technologies being implemented.
+- **Test and validate:** Check behaviour rather than assuming an implementation works.
+- **Collaborate:** Practise communication, issue management, branching, pull requests and code reviews.
+- **Keep improving:** Review previous work and identify opportunities to improve it.
+
+## Long-Term Objective
+
+My long-term objective is to become a capable Full-Stack Developer with the ability to take 
+an application from initial concept through frontend development, backend implementation, 
+database integration, testing and deployment.
+
+The focus is on building practical engineering skills and understanding the complete development lifecycle.
+
+This repository represents an ongoing record of that process, including progress, mistakes, improvements and lessons learned.
