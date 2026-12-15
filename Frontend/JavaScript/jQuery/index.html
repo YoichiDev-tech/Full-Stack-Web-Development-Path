@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Tasks | jQuery</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <header class="app-header">
+            <p class="eyebrow">MY PRODUCTIVITY SPACE</p>
+            <h1>My Tasks</h1>
+            <p>Keep track of what needs to get done.</p>
+        </header>
+
+        <section class="task-summary">
+            <div class="summary-card">
+                <span id="task-count">0 tasks</span>
+                <p>Total tasks</p>
+            </div>
+
+            <div class="summary-card">
+                <span id="remaining-count">0 remaining</span>
+                <p>To complete</p>
+            </div>
+        </section>
+
+        <section class="task-section">
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">Add task</button>
+            </form>
+
+            <div class="task-toolbar">
+                <div class="filters">
+                    <button class="filter-btn active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="active"
+                            aria-pressed="false">
+                        Active
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="completed"
+                            aria-pressed="false">
+                        Completed
+                    </button>
+                </div>
+
+                <button id="clear-completed">
+                    Clear completed
+                </button>
+            </div>
+
+            <ul id="task-list">
+
+                <li class="task-item is-completed">
+                    <label class="task-content">
+                        <input type="checkbox" class="task-checkbox" checked>
+                        <span>Complete frontend fundamentals</span>
+                    </label>
+
+                    <button class="delete-task" aria-label="Delete task">
+                        &times;
+                    </button>
+                </li>
+
+                <li class="task-item">
+                    <label class="task-content">
+                        <input type="checkbox" class="task-checkbox">
+                        <span>Practise jQuery selectors</span>
+                    </label>
+
+                    <button class="delete-task" aria-label="Delete task">
+                        &times;
+                    </button>
+                </li>
+
+                <li class="task-item">
+                    <label class="task-content">
+                        <input type="checkbox" class="task-checkbox">
+                        <span>Prepare for backend development</span>
+                    </label>
+
+                    <button class="delete-task" aria-label="Delete task">
+                        &times;
+                    </button>
+                </li>
+
+            </ul>
+
+            <p id="empty-state">
+                No tasks here. Add something to get started!
+            </p>
+
+        </section>
+
+        <footer>
+            Built while learning jQuery.
+        </footer>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
