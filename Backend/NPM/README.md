@@ -28,6 +28,14 @@ Using the `superheroes` package to generate a random superhero name and display 
 - `package-lock.json` — records the dependency tree and resolved package versions.
 - `node_modules/` — contains the installed packages and their dependencies.
 
+### Dependency Management
+
+The project uses `package.json` to declare its dependencies and `package-lock.json` 
+to preserve the resolved dependency versions.
+
+The `node_modules/` directory contains the packages installed locally through NPM. 
+It is generated through dependency installation and should not be committed to the repository.
+
 ## Technologies
 
 - JavaScript

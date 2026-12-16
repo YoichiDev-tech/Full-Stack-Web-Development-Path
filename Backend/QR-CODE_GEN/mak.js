@@ -1,6 +1,6 @@
 /*
 - use the inquirer package to prompt the user for input
-- use the qrcode package to generate a QR code based on the user's input
+- use the qr-image package to generate a QR code based on the user's input
 - create a txt file to save the user's input using the native fs module
 */
 

@@ -1,48 +1,48 @@
-# JavaScript
+# Frontend Development
 
-## Overview
+This section covers the foundations of frontend web development, focusing 
+on structuring content, styling interfaces, building responsive layouts and introducing 
+interactive browser-based functionality.
 
-This section documents my progress learning JavaScript, including practical exercises, 
-DOM Manipulation, and an introduction to jQuery.
+## Technologies and Topics
 
-## Topics Covered
+### HTML5
+- Semantic HTML and document structure
+- Forms and input elements
+- Structuring web content
 
-### 1. JavaScript
+### CSS3
+- Selectors and specificity
+- Box Model
+- Display properties and positioning
+- Flexbox
+- CSS Grid
+- Responsive design and media queries
 
-- Introduction to JavaScript
-- Writing and executing JavaScript code
-- Working with JavaScript in practical exercises
+### Bootstrap
+- Responsive grid system
+- Components and utility classes
+- Responsive navigation
+- Framework customisation
 
-### 2. DOM Manipulation
-
-- Understanding the Document Object Model (DOM)
-- Selecting HTML elements
-- Accessing and modifying HTML elements
-- Changing element content and styles
-- Interacting with webpage elements
-
-### 3. jQuery
-
+### JavaScript
+- JavaScript fundamentals
+- DOM manipulation
+- Browser interactions
 - Introduction to jQuery
-- Understanding jQuery as a JavaScript library
-- Including jQuery in an HTML document
-- Selecting elements using jQuery
-- Manipulating webpage elements with jQuery
 
 ## Practical Work
 
-### Who Pays?
+This section contains exercises and projects developed while studying frontend technologies, 
+including responsive webpages, CSS layouts, Bootstrap projects and JavaScript exercises.
 
-A small JavaScript exercise that randomly selects a person from a list to pay for something.
+## Documentation
 
-The exercise uses an array of names, a function, and random number generation to select a person.
+- [CSS3](./CSS/README.md)
+- [Bootstrap](./Bootstrap/README.md)
+- [JavaScript](./JavaScript/README.md)
 
-### jQuery
+## Objective
 
-Initial exercises exploring how jQuery can be used to interact with and manipulate HTML elements.
-
-## Learning Progress
-
-**Last topics covered:** DOM Manipulation and jQuery.
-
-**Next step:** Continue following the JavaScript section of the Udemy Full-Stack Web Development Bootcamp.
+Develop the ability to structure, style and build responsive, interactive user interfaces 
+while establishing a strong foundation for full-stack application development.

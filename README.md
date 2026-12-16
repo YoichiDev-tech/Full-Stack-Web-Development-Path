@@ -96,6 +96,21 @@ deeper understanding and larger projects.
 The immediate objective is to establish strong JavaScript fundamentals 
 before progressing into more complex frontend and backend implementations.
 
+### Backend Development — Current Focus
+
+**Node.js and NPM**
+- Introduction to backend development.
+- Node.js runtime environment.
+- Native File System (`fs`) module.
+- Reading and writing local files.
+- NPM and dependency management.
+- CommonJS and ES Modules.
+- Working with external packages.
+- Building a command-line QR Code Generator.
+
+The current focus is on understanding how JavaScript operates outside the browser 
+and how Node.js applications interact with files and external packages.
+
 ### 3. Next Development Areas — Full-Stack Engineering
 
 **Frontend Development**
