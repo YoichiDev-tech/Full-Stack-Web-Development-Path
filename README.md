@@ -108,6 +108,10 @@ before progressing into more complex frontend and backend implementations.
 - Working with external packages.
 - Building a command-line QR Code Generator.
 
+**Express.js application structure**
+- HTTP methods and status
+- Middleware and request handling
+
 The current focus is on understanding how JavaScript operates outside the browser 
 and how Node.js applications interact with files and external packages.
 
@@ -124,11 +128,7 @@ and how Node.js applications interact with files and external packages.
 - Frontend testing.
 
 **Backend Development**
-- Node.js runtime and architecture.
-- Express.js application structure.
 - REST API design.
-- HTTP methods and status codes.
-- Middleware and request handling.
 - Input validation and error handling.
 - Authentication and authorisation.
 - API security and testing.
